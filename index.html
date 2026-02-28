@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>إلى أمنية محمد ❤️</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+overflow:hidden;
+font-family:Arial;
+background:linear-gradient(135deg,#ff7eb3,#ffb6d9);
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+/* صندوق الرسالة */
+.box{
+animation:fade 2s ease;
+}
+
+h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+p{
+font-size:22px;
+width:80%;
+margin:auto;
+line-height:1.6;
+}
+
+button{
+margin-top:25px;
+padding:15px 30px;
+font-size:20px;
+border:none;
+border-radius:15px;
+background:white;
+color:#ff2e88;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+/* حركة الظهور */
+@keyframes fade{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1;}
+}
+
+/* القلوب المتحركة */
+.heart{
+position:absolute;
+bottom:-20px;
+color:white;
+font-size:20px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0) scale(1);
+opacity:1;
+}
+100%{
+transform:translateY(-110vh) scale(1.5);
+opacity:0;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h1>إلى أمنية محمد 💗</h1>
+
+<p>
+من وقت ما عرفتك والدنيا بقت أهدى وأجمل…  
+ضحكتك بقت سبب سعادتي، ووجودك فرق معايا بجد.
+</p>
+
+<h1>أنا بحبك ❤️</h1>
+
+<button onclick="loveMsg()">اضغطي هنا</button>
+</div>
+
+<script>
+
+/* رسالة الزر */
+function loveMsg(){
+alert("تحبي نكمل الحكاية سوا؟ 🌙❤️");
+}
+
+/* إنشاء قلوب متحركة */
+function createHeart(){
+const heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(15+Math.random()*25)+"px";
+document.body.appendChild(heart);
+
+setTimeout(()=>{heart.remove();},6000);
+}
+
+setInterval(createHeart,300);
+
+</script>
+
+</body>
+</html>
